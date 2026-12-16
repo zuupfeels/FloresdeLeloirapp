@@ -1,61 +1,54 @@
 {
   "lista": [
     {
-      "resolucion": "3715/2026",
-      "arancel": 801937.24,
-      "prestacion": "MÓDULO DE APOYO A LA INTEGRACIÓN ESCOLAR (CON EQUIPO)",
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
       "anio": "2026",
-      "mes": "NOVIEMBRE",
-      "id": "res-0-1795100499935"
+      "prestacion": "MODULO DE APOYO A LA INTEGRACION ESCOLAR (CON EQUIPO)",
+      "arancel": 784674.41
     },
     {
-      "id": "res-1-1795100499935",
-      "mes": "NOVIEMBRE",
-      "resolucion": "3715/2026",
-      "arancel": 801937.24,
-      "prestacion": "MÓDULO DE APOYO A LA INTEGRACIÓN ESCOLAR (MODALIDAD AE)",
-      "anio": "2026"
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
+      "anio": "2026",
+      "prestacion": "MODULO DE APOYO A LA INTEGRACION ESCOLAR (MODALIDAD AE)",
+      "arancel": 784674.41
     },
     {
-      "id": "res-2-1795100499935",
-      "resolucion": "3715/2026",
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
       "anio": "2026",
       "prestacion": "ESCOLARIDAD ESPECIAL PRIMARIA JORNADA DOBLE",
-      "arancel": 1228995.4,
-      "mes": "NOVIEMBRE"
+      "arancel": 1202539.53
     },
     {
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
       "anio": "2026",
-      "id": "res-3-1795100499935",
-      "resolucion": "3715/2026",
       "prestacion": "ESCOLARIDAD ESPECIAL PRIMARIA JORNADA SIMPLE",
-      "arancel": 621566.9,
-      "mes": "NOVIEMBRE"
+      "arancel": 608186.79
     },
     {
-      "resolucion": "3715/2026",
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
       "anio": "2026",
-      "mes": "NOVIEMBRE",
       "prestacion": "ESCOLARIDAD ESPECIAL INICIAL JORNADA SIMPLE",
-      "id": "res-4-1795100499935",
-      "arancel": 621566.9
+      "arancel": 608186.79
     },
     {
-      "id": "res-5-1795100499935",
-      "resolucion": "3715/2026",
-      "mes": "NOVIEMBRE",
-      "prestacion": "ESCOLARIDAD FORMACION LABORAL JORNADA DOBLE",
-      "arancel": 1145104.43,
-      "anio": "2026"
-    },
-    {
-      "id": "res-6-1795100499935",
-      "resolucion": "3715/2026",
-      "arancel": 622690.81,
-      "mes": "NOVIEMBRE",
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
       "anio": "2026",
-      "prestacion": "ESCOLARIDAD FORMACION LABORAL JORNADA SIMPLE"
+      "prestacion": "ESCOLARIDAD FORMACION LABORAL JORNADA DOBLE",
+      "arancel": 1120454.43
+    },
+    {
+      "resolucion": "01/2026",
+      "mes": "OCTUBRE",
+      "anio": "2026",
+      "prestacion": "ESCOLARIDAD FORMACION LABORAL JORNADA SIMPLE",
+      "arancel": 609286.5
     }
   ],
-  "updatedAt": "2026-11-19T15:01:39.936Z"
+  "updatedAt": "2026-11-13T14:40:00.000Z"
 }
